@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "run_dir": "B:\\DKGF\\AAAI\\DOC-main\\Result\\E02_2026-12-08_multistart-textanchor\\pgd_eps_4.0_numsteps_10_tau_0.155_temp_75.0",
+    "timestamp": "2026-12-09T05:33:08",
+    "torch": "2.7.0+cu126",
+    "torchvision": "0.22.0+cu126",
+    "cuda": "12.6",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "python": "3.11.18",
+    "datasets": [
+      "cifar10",
+      "cifar100",
+      "STL10"
+    ]
+  },
+  "config": {
+    "evaluate": true,
+    "batch_size": 256,
+    "num_workers": 0,
+    "cache": "./cache",
+    "test_set": [],
+    "test_attack_type": "pgd",
+    "test_eps": 0.01568627450980392,
+    "test_numsteps": 10,
+    "test_stepsize": 0.00392156862745098,
+    "root": "./data",
+    "dataset": "tinyImageNet",
+    "datasets": [
+      "cifar10",
+      "cifar100",
+      "STL10"
+    ],
+    "limit_test_samples": 0,
+    "seed": 1,
+    "victim_resume": null,
+    "outdir": "B:\\DKGF\\AAAI\\DOC-main\\Result\\E02_2026-12-08_multistart-textanchor",
+    "tau_thres": 0.2,
+    "beta": 2.0,
+    "DOC_eps": 0.01568627450980392,
+    "DOC_numsteps": 4,
+    "DOC_stepsize": 0.011764705882352941,
+    "learnable_tau": 0.155,
+    "temperature": 75.0,
+    "adaptive_lambda": true,
+    "lam_min": 0.02,
+    "lam_max": 0.1,
+    "orth_lam": 0.05,
+    "multi_start": 4,
+    "select_mode": "margin",
+    "run_dir": "B:\\DKGF\\AAAI\\DOC-main\\Result\\E02_2026-12-08_multistart-textanchor\\pgd_eps_4.0_numsteps_10_tau_0.155_temp_75.0",
+    "imagenet_root": "/home/dataset/imagenet-1k",
+    "tinyimagenet_root": "data/tiny-imagenet-200"
+  },
+  "datasets": {
+    "cifar10": {
+      "clean": 85.1,
+      "clean_DOC": 81.77,
+      "adv": 0.0,
+      "adv_DOC": 45.86
+    },
+    "cifar100": {
+      "clean": 57.15,
+      "clean_DOC": 56.59,
+      "adv": 0.0,
+      "adv_DOC": 20.1
+    },
+    "STL10": {
+      "clean": 96.4125,
+      "clean_DOC": 95.9,
+      "adv": 0.0625,
+      "adv_DOC": 79.0
+    }
+  },
+  "avg": {
+    "clean": 79.55416666666666,
+    "clean_DOC": 78.08666666666667,
+    "adv": 0.020833333333333332,
+    "adv_DOC": 48.32
+  },
+  "avg_excluding_dataset": {
+    "clean": 79.55416666666666,
+    "clean_DOC": 78.08666666666667,
+    "adv": 0.020833333333333332,
+    "adv_DOC": 48.32
+  }
+}

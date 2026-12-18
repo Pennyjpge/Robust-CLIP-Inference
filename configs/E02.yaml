@@ -1,0 +1,39 @@
+meta:
+  id: E02
+  date: '2026-12-08'
+  slug: multistart-textanchor
+  title: 多起点反攻 + 文本锚点选择
+  hypothesis: 用 K=4 条独立轨迹生成候选反攻，按与文本锚点的分类 margin 选 top-1，比单轨迹覆盖更广且无需额外监督，robust 再提升超过
+    1 个点。
+  parent: E01
+  status: done
+  diffstat: 1 文件 +55/-9
+  created: '2026-12-08'
+  started: '2026-12-08 20:06:53'
+  finished: '2026-12-09 05:33:09'
+  wall_time_sec: 33976.4
+  exit_code: 0
+run:
+  batch_size: 256
+  num_workers: 0
+  test_attack_type: pgd
+  test_eps: 4
+  test_numsteps: 10
+  test_stepsize: 1
+  seed: 1
+  DOC_eps: 4
+  beta: 2
+  DOC_numsteps: 4
+  DOC_stepsize: 3.0
+  learnable_tau: 0.155
+  temperature: 75.0
+  datasets:
+  - cifar10
+  - cifar100
+  - STL10
+  limit_test_samples: 0
+  multi_start: 4
+  select_mode: margin
+  adaptive_lambda: true
+  lam_min: 0.02
+  lam_max: 0.1

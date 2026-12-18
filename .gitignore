@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.idea/
+.vscode/
+data/*
+!data/README.md
+cache/
+outputs/
+*.log
+*.pth
+*.pt
